@@ -1,0 +1,16 @@
+{
+  "experiment": "gaia_meta_team_style",
+  "source_pool": "data/agents/gaia",
+  "data_root": "data/gaia",
+  "model": "qwen",
+  "bank_dir": "runs/gaia/banks",
+  "output_dir": "runs/gaia",
+  "levels": [1, 2, 3],
+  "baselines_enabled": false,
+  "real_llm_execution_enabled": false,
+  "qwen_env": {
+    "QWEN_API_KEY": "required when --real-llm is used; DASHSCOPE_API_KEY is also accepted",
+    "QWEN_MODEL": "qwen-plus",
+    "QWEN_BASE_URL": "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  }
+}

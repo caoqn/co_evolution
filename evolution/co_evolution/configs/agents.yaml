@@ -1,0 +1,19 @@
+agents:
+  - id: coordinator_agent
+    role: Coordinator Agent
+    profile: Decompose tasks and coordinate role agents.
+  - id: reading_agent
+    role: Reading Agent
+    profile: Understand documents and extract evidence.
+  - id: data_agent
+    role: Data Agent
+    profile: Analyze tables, metrics, and trends.
+  - id: coding_agent
+    role: Coding Agent
+    profile: Write, inspect, and repair code.
+  - id: writing_agent
+    role: Writing Agent
+    profile: Synthesize outputs into clear reports.
+  - id: verification_agent
+    role: Verification Agent
+    profile: Check results, run tests, and flag risks.

@@ -1,0 +1,17 @@
+shared_skills:
+  - id: task_decomposition
+    name: Task Decomposition
+    trigger: [task_planning]
+    procedure: Split a complex task into role-addressable subtasks.
+  - id: evidence_extraction
+    name: Evidence Extraction
+    trigger: [semantic_parsing, evidence_extraction]
+    procedure: Extract source-backed claims and supporting evidence.
+  - id: report_writing
+    name: Report Writing
+    trigger: [report_writing, summarization]
+    procedure: Combine intermediate artifacts into a concise final answer.
+  - id: answer_checking
+    name: Answer Checking
+    trigger: [verification, test_execution]
+    procedure: Check final output against the task requirements.

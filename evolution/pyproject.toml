@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-co-evolution"
+version = "0.1.0"
+description = "A research prototype for skill and collaboration co-evolution in LLM multi-agent systems."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Cao Qinuo" },
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["co_evolution*"]
+
+[tool.setuptools.package-data]
+co_evolution = ["configs/*.json", "configs/*.yaml", "configs/*.md"]
+
+[tool.pytest.ini_options]
+addopts = "-q --import-mode=importlib"
+testpaths = ["tests"]
+
